@@ -900,3 +900,11 @@ header#masthead{position:sticky !important;top:0;z-index:100}
 .fluentform_wrapper_3 .jmt-quote-legend p{font-size:14px;color:#64748b;margin:0}
 .fluentform_wrapper_3 fieldset>.ff-el-section-break:first-of-type{margin-top:0;padding-top:0;border-top:0}
 .fluentform_wrapper_3 .ff-el-input--content .ff-el-form-check{margin-bottom:4px}
+/* Phone/tablet header: logo, call icon and menu button on one row */
+@media (max-width:1024px){
+ #masthead .elementor-element-3c0aadb>.e-con-inner,#masthead .elementor-element-3c0aadb.e-con-full{flex-wrap:nowrap !important}
+ .elementor-element.elementor-element-3b6d21e{flex:0 0 auto !important;width:auto !important;--width:auto;order:10}
+ .elementor-element-3b6d21e .hfe-nav-menu__toggle{width:44px;height:44px;border-radius:9999px;display:flex;align-items:center;justify-content:center;color:#0c2650}
+ .elementor-element-3b6d21e nav.hfe-dropdown{position:fixed;left:0;right:0;top:auto;width:100vw !important;background:#fff;box-shadow:0 24px 48px -16px rgb(7 23 51 / .35);border-top:1px solid #e2e8f0}
+ .elementor-element-3b6d21e nav.hfe-dropdown a.hfe-menu-item{font-size:18px;padding:14px 24px;color:#1e293b}
+}
