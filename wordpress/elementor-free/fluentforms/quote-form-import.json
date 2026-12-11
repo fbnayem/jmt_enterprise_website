@@ -1,0 +1,4123 @@
+[
+  {
+    "id": "1",
+    "title": "Request a Quote",
+    "status": "published",
+    "appearance_settings": null,
+    "form_fields": {
+      "fields": [
+        {
+          "index": 1,
+          "element": "section_break",
+          "attributes": {
+            "id": "",
+            "class": "jmt-quote-stephead"
+          },
+          "settings": {
+            "label": "1. Pickup and delivery",
+            "description": "Step 1 of 4",
+            "align": "left",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Section Break",
+            "icon_class": "ff-edit-section-break",
+            "template": "sectionBreak"
+          },
+          "uniqElKey": "el_1765400000001"
+        },
+        {
+          "index": 7,
+          "element": "select",
+          "attributes": {
+            "autocomplete": "",
+            "name": "service_type",
+            "value": "",
+            "id": "",
+            "class": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "label": "What do you need?",
+            "admin_field_label": "",
+            "help_message": "",
+            "container_class": "",
+            "label_placement": "",
+            "placeholder": "Choose a service",
+            "advanced_options": [
+              {
+                "label": "Marketplace and personal purchase pickups",
+                "value": "Marketplace and personal purchase pickups",
+                "calc_value": "",
+                "id": 0
+              },
+              {
+                "label": "Furniture and appliance delivery",
+                "value": "Furniture and appliance delivery",
+                "calc_value": "",
+                "id": 1
+              },
+              {
+                "label": "Heavy and oversized items",
+                "value": "Heavy and oversized items",
+                "calc_value": "",
+                "id": 2
+              },
+              {
+                "label": "Antiques, fragile and specialty items",
+                "value": "Antiques, fragile and specialty items",
+                "calc_value": "",
+                "id": 3
+              },
+              {
+                "label": "Home-to-home item transportation",
+                "value": "Home-to-home item transportation",
+                "calc_value": "",
+                "id": 4
+              },
+              {
+                "label": "Small-business deliveries",
+                "value": "Small-business deliveries",
+                "calc_value": "",
+                "id": 5
+              },
+              {
+                "label": "Same-day and scheduled deliveries",
+                "value": "Same-day and scheduled deliveries",
+                "calc_value": "",
+                "id": 6
+              },
+              {
+                "label": "Not sure / something else",
+                "value": "Not sure / something else",
+                "calc_value": "",
+                "id": 7
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_option_groups": "no",
+            "enable_select_2": "no",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Choose a service.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "randomize_options": "no"
+          },
+          "editor_options": {
+            "title": "Dropdown",
+            "icon_class": "ff-edit-dropdown",
+            "element": "select",
+            "template": "select"
+          },
+          "uniqElKey": "el_1765400000002"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "customer_type",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Is this for you or a business?",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Individual",
+                "value": "Individual",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Business",
+                "value": "Business",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Choose Individual or Business.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000003"
+        },
+        {
+          "index": 2,
+          "element": "input_text",
+          "attributes": {
+            "autocomplete": "organization",
+            "type": "text",
+            "name": "company_name",
+            "value": "",
+            "class": "",
+            "placeholder": "If this is for a business",
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Company name (optional)",
+            "label_placement": "",
+            "admin_field_label": "",
+            "help_message": "",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": true,
+              "conditions": [
+                {
+                  "field": "customer_type",
+                  "value": "Business",
+                  "operator": "="
+                }
+              ]
+            },
+            "is_unique": "no",
+            "unique_validation_message": "This value need to be unique."
+          },
+          "editor_options": {
+            "title": "Simple Text",
+            "icon_class": "ff-edit-text",
+            "template": "inputText"
+          },
+          "uniqElKey": "el_1765400000004"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<h3>Pickup address</h3>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": "jmt-quote-legend"
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000005"
+        },
+        {
+          "index": 1,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 66.67,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "address-line1",
+                    "type": "text",
+                    "name": "pickup_street",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Street address",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter the street address.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000006"
+                }
+              ]
+            },
+            {
+              "width": 33.33,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "address-line2",
+                    "type": "text",
+                    "name": "pickup_unit",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Apt / unit (optional)",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000007"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Two Column Container",
+            "icon_class": "ff-edit-column-2"
+          },
+          "uniqElKey": "el_1765400000008"
+        },
+        {
+          "index": 2,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 50,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "address-level2",
+                    "type": "text",
+                    "name": "pickup_city",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "City",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter the city.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000009"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 7,
+                  "element": "select",
+                  "attributes": {
+                    "autocomplete": "address-level1",
+                    "name": "pickup_state",
+                    "value": "",
+                    "id": "",
+                    "class": ""
+                  },
+                  "settings": {
+                    "dynamic_default_value": "",
+                    "label": "State",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "container_class": "",
+                    "label_placement": "",
+                    "placeholder": "–",
+                    "advanced_options": [
+                      {
+                        "label": "AL",
+                        "value": "AL",
+                        "calc_value": "",
+                        "id": 0
+                      },
+                      {
+                        "label": "AK",
+                        "value": "AK",
+                        "calc_value": "",
+                        "id": 1
+                      },
+                      {
+                        "label": "AZ",
+                        "value": "AZ",
+                        "calc_value": "",
+                        "id": 2
+                      },
+                      {
+                        "label": "AR",
+                        "value": "AR",
+                        "calc_value": "",
+                        "id": 3
+                      },
+                      {
+                        "label": "CA",
+                        "value": "CA",
+                        "calc_value": "",
+                        "id": 4
+                      },
+                      {
+                        "label": "CO",
+                        "value": "CO",
+                        "calc_value": "",
+                        "id": 5
+                      },
+                      {
+                        "label": "CT",
+                        "value": "CT",
+                        "calc_value": "",
+                        "id": 6
+                      },
+                      {
+                        "label": "DE",
+                        "value": "DE",
+                        "calc_value": "",
+                        "id": 7
+                      },
+                      {
+                        "label": "DC",
+                        "value": "DC",
+                        "calc_value": "",
+                        "id": 8
+                      },
+                      {
+                        "label": "FL",
+                        "value": "FL",
+                        "calc_value": "",
+                        "id": 9
+                      },
+                      {
+                        "label": "GA",
+                        "value": "GA",
+                        "calc_value": "",
+                        "id": 10
+                      },
+                      {
+                        "label": "HI",
+                        "value": "HI",
+                        "calc_value": "",
+                        "id": 11
+                      },
+                      {
+                        "label": "ID",
+                        "value": "ID",
+                        "calc_value": "",
+                        "id": 12
+                      },
+                      {
+                        "label": "IL",
+                        "value": "IL",
+                        "calc_value": "",
+                        "id": 13
+                      },
+                      {
+                        "label": "IN",
+                        "value": "IN",
+                        "calc_value": "",
+                        "id": 14
+                      },
+                      {
+                        "label": "IA",
+                        "value": "IA",
+                        "calc_value": "",
+                        "id": 15
+                      },
+                      {
+                        "label": "KS",
+                        "value": "KS",
+                        "calc_value": "",
+                        "id": 16
+                      },
+                      {
+                        "label": "KY",
+                        "value": "KY",
+                        "calc_value": "",
+                        "id": 17
+                      },
+                      {
+                        "label": "LA",
+                        "value": "LA",
+                        "calc_value": "",
+                        "id": 18
+                      },
+                      {
+                        "label": "ME",
+                        "value": "ME",
+                        "calc_value": "",
+                        "id": 19
+                      },
+                      {
+                        "label": "MD",
+                        "value": "MD",
+                        "calc_value": "",
+                        "id": 20
+                      },
+                      {
+                        "label": "MA",
+                        "value": "MA",
+                        "calc_value": "",
+                        "id": 21
+                      },
+                      {
+                        "label": "MI",
+                        "value": "MI",
+                        "calc_value": "",
+                        "id": 22
+                      },
+                      {
+                        "label": "MN",
+                        "value": "MN",
+                        "calc_value": "",
+                        "id": 23
+                      },
+                      {
+                        "label": "MS",
+                        "value": "MS",
+                        "calc_value": "",
+                        "id": 24
+                      },
+                      {
+                        "label": "MO",
+                        "value": "MO",
+                        "calc_value": "",
+                        "id": 25
+                      },
+                      {
+                        "label": "MT",
+                        "value": "MT",
+                        "calc_value": "",
+                        "id": 26
+                      },
+                      {
+                        "label": "NE",
+                        "value": "NE",
+                        "calc_value": "",
+                        "id": 27
+                      },
+                      {
+                        "label": "NV",
+                        "value": "NV",
+                        "calc_value": "",
+                        "id": 28
+                      },
+                      {
+                        "label": "NH",
+                        "value": "NH",
+                        "calc_value": "",
+                        "id": 29
+                      },
+                      {
+                        "label": "NJ",
+                        "value": "NJ",
+                        "calc_value": "",
+                        "id": 30
+                      },
+                      {
+                        "label": "NM",
+                        "value": "NM",
+                        "calc_value": "",
+                        "id": 31
+                      },
+                      {
+                        "label": "NY",
+                        "value": "NY",
+                        "calc_value": "",
+                        "id": 32
+                      },
+                      {
+                        "label": "NC",
+                        "value": "NC",
+                        "calc_value": "",
+                        "id": 33
+                      },
+                      {
+                        "label": "ND",
+                        "value": "ND",
+                        "calc_value": "",
+                        "id": 34
+                      },
+                      {
+                        "label": "OH",
+                        "value": "OH",
+                        "calc_value": "",
+                        "id": 35
+                      },
+                      {
+                        "label": "OK",
+                        "value": "OK",
+                        "calc_value": "",
+                        "id": 36
+                      },
+                      {
+                        "label": "OR",
+                        "value": "OR",
+                        "calc_value": "",
+                        "id": 37
+                      },
+                      {
+                        "label": "PA",
+                        "value": "PA",
+                        "calc_value": "",
+                        "id": 38
+                      },
+                      {
+                        "label": "RI",
+                        "value": "RI",
+                        "calc_value": "",
+                        "id": 39
+                      },
+                      {
+                        "label": "SC",
+                        "value": "SC",
+                        "calc_value": "",
+                        "id": 40
+                      },
+                      {
+                        "label": "SD",
+                        "value": "SD",
+                        "calc_value": "",
+                        "id": 41
+                      },
+                      {
+                        "label": "TN",
+                        "value": "TN",
+                        "calc_value": "",
+                        "id": 42
+                      },
+                      {
+                        "label": "TX",
+                        "value": "TX",
+                        "calc_value": "",
+                        "id": 43
+                      },
+                      {
+                        "label": "UT",
+                        "value": "UT",
+                        "calc_value": "",
+                        "id": 44
+                      },
+                      {
+                        "label": "VT",
+                        "value": "VT",
+                        "calc_value": "",
+                        "id": 45
+                      },
+                      {
+                        "label": "VA",
+                        "value": "VA",
+                        "calc_value": "",
+                        "id": 46
+                      },
+                      {
+                        "label": "WA",
+                        "value": "WA",
+                        "calc_value": "",
+                        "id": 47
+                      },
+                      {
+                        "label": "WV",
+                        "value": "WV",
+                        "calc_value": "",
+                        "id": 48
+                      },
+                      {
+                        "label": "WI",
+                        "value": "WI",
+                        "calc_value": "",
+                        "id": 49
+                      },
+                      {
+                        "label": "WY",
+                        "value": "WY",
+                        "calc_value": "",
+                        "id": 50
+                      }
+                    ],
+                    "calc_value_status": false,
+                    "enable_image_input": false,
+                    "values_visible": false,
+                    "enable_option_groups": "no",
+                    "enable_select_2": "no",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Choose a state.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "randomize_options": "no"
+                  },
+                  "editor_options": {
+                    "title": "Dropdown",
+                    "icon_class": "ff-edit-dropdown",
+                    "element": "select",
+                    "template": "select"
+                  },
+                  "uniqElKey": "el_1765400000010"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "postal-code",
+                    "type": "text",
+                    "name": "pickup_zip",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": 10
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "ZIP code",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter a 5-digit ZIP code.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000011"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Three Column Container",
+            "icon_class": "ff-edit-three-column"
+          },
+          "uniqElKey": "el_1765400000012"
+        },
+        {
+          "index": 3,
+          "element": "textarea",
+          "attributes": {
+            "autocomplete": "",
+            "name": "extra_stops",
+            "value": "",
+            "id": "",
+            "class": "",
+            "placeholder": "",
+            "rows": 4,
+            "cols": 2,
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Extra stops (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "help_message": "Add up to 3 extra stops. For each stop, say whether it is a pickup or a drop-off, and give the address and any notes for that stop.",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Text Area",
+            "icon_class": "ff-edit-textarea",
+            "template": "inputTextarea"
+          },
+          "uniqElKey": "el_1765400000013"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<h3>Drop-off address</h3>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": "jmt-quote-legend"
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000014"
+        },
+        {
+          "index": 1,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 66.67,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "address-line1",
+                    "type": "text",
+                    "name": "dropoff_street",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Street address",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter the street address.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000015"
+                }
+              ]
+            },
+            {
+              "width": 33.33,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "address-line2",
+                    "type": "text",
+                    "name": "dropoff_unit",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Apt / unit (optional)",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000016"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Two Column Container",
+            "icon_class": "ff-edit-column-2"
+          },
+          "uniqElKey": "el_1765400000017"
+        },
+        {
+          "index": 2,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 50,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "address-level2",
+                    "type": "text",
+                    "name": "dropoff_city",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "City",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter the city.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000018"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 7,
+                  "element": "select",
+                  "attributes": {
+                    "autocomplete": "address-level1",
+                    "name": "dropoff_state",
+                    "value": "",
+                    "id": "",
+                    "class": ""
+                  },
+                  "settings": {
+                    "dynamic_default_value": "",
+                    "label": "State",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "container_class": "",
+                    "label_placement": "",
+                    "placeholder": "–",
+                    "advanced_options": [
+                      {
+                        "label": "AL",
+                        "value": "AL",
+                        "calc_value": "",
+                        "id": 0
+                      },
+                      {
+                        "label": "AK",
+                        "value": "AK",
+                        "calc_value": "",
+                        "id": 1
+                      },
+                      {
+                        "label": "AZ",
+                        "value": "AZ",
+                        "calc_value": "",
+                        "id": 2
+                      },
+                      {
+                        "label": "AR",
+                        "value": "AR",
+                        "calc_value": "",
+                        "id": 3
+                      },
+                      {
+                        "label": "CA",
+                        "value": "CA",
+                        "calc_value": "",
+                        "id": 4
+                      },
+                      {
+                        "label": "CO",
+                        "value": "CO",
+                        "calc_value": "",
+                        "id": 5
+                      },
+                      {
+                        "label": "CT",
+                        "value": "CT",
+                        "calc_value": "",
+                        "id": 6
+                      },
+                      {
+                        "label": "DE",
+                        "value": "DE",
+                        "calc_value": "",
+                        "id": 7
+                      },
+                      {
+                        "label": "DC",
+                        "value": "DC",
+                        "calc_value": "",
+                        "id": 8
+                      },
+                      {
+                        "label": "FL",
+                        "value": "FL",
+                        "calc_value": "",
+                        "id": 9
+                      },
+                      {
+                        "label": "GA",
+                        "value": "GA",
+                        "calc_value": "",
+                        "id": 10
+                      },
+                      {
+                        "label": "HI",
+                        "value": "HI",
+                        "calc_value": "",
+                        "id": 11
+                      },
+                      {
+                        "label": "ID",
+                        "value": "ID",
+                        "calc_value": "",
+                        "id": 12
+                      },
+                      {
+                        "label": "IL",
+                        "value": "IL",
+                        "calc_value": "",
+                        "id": 13
+                      },
+                      {
+                        "label": "IN",
+                        "value": "IN",
+                        "calc_value": "",
+                        "id": 14
+                      },
+                      {
+                        "label": "IA",
+                        "value": "IA",
+                        "calc_value": "",
+                        "id": 15
+                      },
+                      {
+                        "label": "KS",
+                        "value": "KS",
+                        "calc_value": "",
+                        "id": 16
+                      },
+                      {
+                        "label": "KY",
+                        "value": "KY",
+                        "calc_value": "",
+                        "id": 17
+                      },
+                      {
+                        "label": "LA",
+                        "value": "LA",
+                        "calc_value": "",
+                        "id": 18
+                      },
+                      {
+                        "label": "ME",
+                        "value": "ME",
+                        "calc_value": "",
+                        "id": 19
+                      },
+                      {
+                        "label": "MD",
+                        "value": "MD",
+                        "calc_value": "",
+                        "id": 20
+                      },
+                      {
+                        "label": "MA",
+                        "value": "MA",
+                        "calc_value": "",
+                        "id": 21
+                      },
+                      {
+                        "label": "MI",
+                        "value": "MI",
+                        "calc_value": "",
+                        "id": 22
+                      },
+                      {
+                        "label": "MN",
+                        "value": "MN",
+                        "calc_value": "",
+                        "id": 23
+                      },
+                      {
+                        "label": "MS",
+                        "value": "MS",
+                        "calc_value": "",
+                        "id": 24
+                      },
+                      {
+                        "label": "MO",
+                        "value": "MO",
+                        "calc_value": "",
+                        "id": 25
+                      },
+                      {
+                        "label": "MT",
+                        "value": "MT",
+                        "calc_value": "",
+                        "id": 26
+                      },
+                      {
+                        "label": "NE",
+                        "value": "NE",
+                        "calc_value": "",
+                        "id": 27
+                      },
+                      {
+                        "label": "NV",
+                        "value": "NV",
+                        "calc_value": "",
+                        "id": 28
+                      },
+                      {
+                        "label": "NH",
+                        "value": "NH",
+                        "calc_value": "",
+                        "id": 29
+                      },
+                      {
+                        "label": "NJ",
+                        "value": "NJ",
+                        "calc_value": "",
+                        "id": 30
+                      },
+                      {
+                        "label": "NM",
+                        "value": "NM",
+                        "calc_value": "",
+                        "id": 31
+                      },
+                      {
+                        "label": "NY",
+                        "value": "NY",
+                        "calc_value": "",
+                        "id": 32
+                      },
+                      {
+                        "label": "NC",
+                        "value": "NC",
+                        "calc_value": "",
+                        "id": 33
+                      },
+                      {
+                        "label": "ND",
+                        "value": "ND",
+                        "calc_value": "",
+                        "id": 34
+                      },
+                      {
+                        "label": "OH",
+                        "value": "OH",
+                        "calc_value": "",
+                        "id": 35
+                      },
+                      {
+                        "label": "OK",
+                        "value": "OK",
+                        "calc_value": "",
+                        "id": 36
+                      },
+                      {
+                        "label": "OR",
+                        "value": "OR",
+                        "calc_value": "",
+                        "id": 37
+                      },
+                      {
+                        "label": "PA",
+                        "value": "PA",
+                        "calc_value": "",
+                        "id": 38
+                      },
+                      {
+                        "label": "RI",
+                        "value": "RI",
+                        "calc_value": "",
+                        "id": 39
+                      },
+                      {
+                        "label": "SC",
+                        "value": "SC",
+                        "calc_value": "",
+                        "id": 40
+                      },
+                      {
+                        "label": "SD",
+                        "value": "SD",
+                        "calc_value": "",
+                        "id": 41
+                      },
+                      {
+                        "label": "TN",
+                        "value": "TN",
+                        "calc_value": "",
+                        "id": 42
+                      },
+                      {
+                        "label": "TX",
+                        "value": "TX",
+                        "calc_value": "",
+                        "id": 43
+                      },
+                      {
+                        "label": "UT",
+                        "value": "UT",
+                        "calc_value": "",
+                        "id": 44
+                      },
+                      {
+                        "label": "VT",
+                        "value": "VT",
+                        "calc_value": "",
+                        "id": 45
+                      },
+                      {
+                        "label": "VA",
+                        "value": "VA",
+                        "calc_value": "",
+                        "id": 46
+                      },
+                      {
+                        "label": "WA",
+                        "value": "WA",
+                        "calc_value": "",
+                        "id": 47
+                      },
+                      {
+                        "label": "WV",
+                        "value": "WV",
+                        "calc_value": "",
+                        "id": 48
+                      },
+                      {
+                        "label": "WI",
+                        "value": "WI",
+                        "calc_value": "",
+                        "id": 49
+                      },
+                      {
+                        "label": "WY",
+                        "value": "WY",
+                        "calc_value": "",
+                        "id": 50
+                      }
+                    ],
+                    "calc_value_status": false,
+                    "enable_image_input": false,
+                    "values_visible": false,
+                    "enable_option_groups": "no",
+                    "enable_select_2": "no",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Choose a state.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "randomize_options": "no"
+                  },
+                  "editor_options": {
+                    "title": "Dropdown",
+                    "icon_class": "ff-edit-dropdown",
+                    "element": "select",
+                    "template": "select"
+                  },
+                  "uniqElKey": "el_1765400000019"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "postal-code",
+                    "type": "text",
+                    "name": "dropoff_zip",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": 10
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "ZIP code",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter a 5-digit ZIP code.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000020"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Three Column Container",
+            "icon_class": "ff-edit-three-column"
+          },
+          "uniqElKey": "el_1765400000021"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<h3>Requested timing</h3>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": "jmt-quote-legend"
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000022"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<p>This is your preference, not a reserved time slot. Times are in Mountain Time (America/Denver). JMT confirms availability with your quote.</p>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": ""
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000023"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "date_mode",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Preferred date",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "As soon as possible (Same-day depends on JMT's availability)",
+                "value": "As soon as possible",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Choose a date",
+                "value": "Choose a date",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Choose a preferred date or As soon as possible.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000024"
+        },
+        {
+          "index": 13,
+          "element": "input_date",
+          "attributes": {
+            "autocomplete": "",
+            "type": "text",
+            "name": "requested_date",
+            "value": "",
+            "id": "",
+            "class": "",
+            "placeholder": "mm/dd/yyyy"
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Requested date",
+            "admin_field_label": "",
+            "label_placement": "",
+            "date_config": "",
+            "date_format": "m/d/Y",
+            "help_message": "",
+            "is_time_enabled": false,
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Choose a preferred date.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": true,
+              "conditions": [
+                {
+                  "field": "date_mode",
+                  "value": "Choose a date",
+                  "operator": "="
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Time & Date",
+            "icon_class": "ff-edit-date",
+            "template": "inputText"
+          },
+          "uniqElKey": "el_1765400000025"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "time_window",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Requested time of day",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Flexible",
+                "value": "Flexible",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Morning",
+                "value": "Morning",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Afternoon",
+                "value": "Afternoon",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              },
+              {
+                "label": "Evening",
+                "value": "Evening",
+                "calc_value": "",
+                "image": "",
+                "id": 3
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Choose a time window or Flexible.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000026"
+        },
+        {
+          "index": 1,
+          "element": "section_break",
+          "attributes": {
+            "id": "",
+            "class": "jmt-quote-stephead"
+          },
+          "settings": {
+            "label": "2. Items and access",
+            "description": "Step 2 of 4",
+            "align": "left",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Section Break",
+            "icon_class": "ff-edit-section-break",
+            "template": "sectionBreak"
+          },
+          "uniqElKey": "el_1765400000027"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<h3>Item 1</h3>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": "jmt-quote-legend"
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000028"
+        },
+        {
+          "index": 1,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 75,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "",
+                    "type": "text",
+                    "name": "item_description",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "For example: 3-seat sofa, washing machine, antique mirror.",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "What is it?",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Describe the item.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000029"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 6,
+                  "element": "input_number",
+                  "attributes": {
+                    "autocomplete": "",
+                    "type": "number",
+                    "name": "item_quantity",
+                    "value": "1",
+                    "id": "",
+                    "class": "",
+                    "placeholder": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Quantity",
+                    "admin_field_label": "",
+                    "label_placement": "",
+                    "help_message": "",
+                    "number_step": "1",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "numeric_formatter": "",
+                    "mobile_keyboard_type_number": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter a quantity from 1 to 999.",
+                        "global_message": "This field is required",
+                        "global": false
+                      },
+                      "numeric": {
+                        "value": true,
+                        "message": "Enter a quantity from 1 to 999.",
+                        "global_message": "This field must contain numeric value",
+                        "global": false
+                      },
+                      "min": {
+                        "value": 1,
+                        "message": "Enter a quantity from 1 to 999.",
+                        "global_message": "Minimum value is ",
+                        "global": false
+                      },
+                      "max": {
+                        "value": 999,
+                        "message": "Enter a quantity from 1 to 999.",
+                        "global_message": "Maximum value is ",
+                        "global": false
+                      },
+                      "digits": {
+                        "value": "",
+                        "message": "",
+                        "global_message": "",
+                        "global": true
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "calculation_settings": {
+                      "status": false,
+                      "formula": ""
+                    }
+                  },
+                  "editor_options": {
+                    "title": "Numeric Field",
+                    "icon_class": "ff-edit-numeric",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000030"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Two Column Container",
+            "icon_class": "ff-edit-column-2"
+          },
+          "uniqElKey": "el_1765400000031"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "item_size_known",
+            "value": "Not sure"
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Do you know the size or weight?",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Not sure (That's fine. Photos or a description help.)",
+                "value": "Not sure",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Yes, I'll add what I know",
+                "value": "Yes, I'll add what I know",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000032"
+        },
+        {
+          "index": 3,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": true,
+              "conditions": [
+                {
+                  "field": "item_size_known",
+                  "value": "Yes, I'll add what I know",
+                  "operator": "="
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "",
+                    "type": "text",
+                    "name": "item_length",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Length (optional)",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000033"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "",
+                    "type": "text",
+                    "name": "item_width",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Width (optional)",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000034"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "",
+                    "type": "text",
+                    "name": "item_height",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Height (optional)",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000035"
+                }
+              ]
+            },
+            {
+              "width": 25,
+              "fields": [
+                {
+                  "index": 7,
+                  "element": "select",
+                  "attributes": {
+                    "autocomplete": "",
+                    "name": "item_dimension_unit",
+                    "value": "inches",
+                    "id": "",
+                    "class": ""
+                  },
+                  "settings": {
+                    "dynamic_default_value": "",
+                    "label": "Units (optional)",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "container_class": "",
+                    "label_placement": "",
+                    "placeholder": "",
+                    "advanced_options": [
+                      {
+                        "label": "inches",
+                        "value": "inches",
+                        "calc_value": "",
+                        "id": 0
+                      },
+                      {
+                        "label": "feet",
+                        "value": "feet",
+                        "calc_value": "",
+                        "id": 1
+                      },
+                      {
+                        "label": "cm",
+                        "value": "cm",
+                        "calc_value": "",
+                        "id": 2
+                      }
+                    ],
+                    "calc_value_status": false,
+                    "enable_image_input": false,
+                    "values_visible": false,
+                    "enable_option_groups": "no",
+                    "enable_select_2": "no",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "randomize_options": "no"
+                  },
+                  "editor_options": {
+                    "title": "Dropdown",
+                    "icon_class": "ff-edit-dropdown",
+                    "element": "select",
+                    "template": "select"
+                  },
+                  "uniqElKey": "el_1765400000036"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Four Column Container",
+            "icon_class": "ff-edit-three-column"
+          },
+          "uniqElKey": "el_1765400000037"
+        },
+        {
+          "index": 1,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": true,
+              "conditions": [
+                {
+                  "field": "item_size_known",
+                  "value": "Yes, I'll add what I know",
+                  "operator": "="
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 66.67,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "",
+                    "type": "text",
+                    "name": "item_weight",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Estimated weight (optional)",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000038"
+                }
+              ]
+            },
+            {
+              "width": 33.33,
+              "fields": [
+                {
+                  "index": 7,
+                  "element": "select",
+                  "attributes": {
+                    "autocomplete": "",
+                    "name": "item_weight_unit",
+                    "value": "lb",
+                    "id": "",
+                    "class": ""
+                  },
+                  "settings": {
+                    "dynamic_default_value": "",
+                    "label": "Units (optional)",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "container_class": "",
+                    "label_placement": "",
+                    "placeholder": "",
+                    "advanced_options": [
+                      {
+                        "label": "lb",
+                        "value": "lb",
+                        "calc_value": "",
+                        "id": 0
+                      },
+                      {
+                        "label": "kg",
+                        "value": "kg",
+                        "calc_value": "",
+                        "id": 1
+                      }
+                    ],
+                    "calc_value_status": false,
+                    "enable_image_input": false,
+                    "values_visible": false,
+                    "enable_option_groups": "no",
+                    "enable_select_2": "no",
+                    "validation_rules": {
+                      "required": {
+                        "value": false,
+                        "message": "This field is required.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "randomize_options": "no"
+                  },
+                  "editor_options": {
+                    "title": "Dropdown",
+                    "icon_class": "ff-edit-dropdown",
+                    "element": "select",
+                    "template": "select"
+                  },
+                  "uniqElKey": "el_1765400000039"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Two Column Container",
+            "icon_class": "ff-edit-column-2"
+          },
+          "uniqElKey": "el_1765400000040"
+        },
+        {
+          "index": 9,
+          "element": "input_checkbox",
+          "attributes": {
+            "type": "checkbox",
+            "name": "item_handling",
+            "value": []
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Item 1 handling",
+            "admin_field_label": "Item 1 handling",
+            "label_placement": "hide_label",
+            "display_type": "",
+            "help_message": "",
+            "advanced_options": [
+              {
+                "label": "Fragile",
+                "value": "Fragile",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Oversized or very heavy",
+                "value": "Oversized or very heavy",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "randomize_options": "no",
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              },
+              "max_selection": {
+                "value": "",
+                "message": "",
+                "global_message": "",
+                "global": true
+              },
+              "min_selection": {
+                "value": "",
+                "message": "",
+                "global_message": "",
+                "global": true
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Checkbox",
+            "icon_class": "ff-edit-checkbox-1",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000041"
+        },
+        {
+          "index": 3,
+          "element": "textarea",
+          "attributes": {
+            "autocomplete": "",
+            "name": "other_items",
+            "value": "",
+            "id": "",
+            "class": "",
+            "placeholder": "",
+            "rows": 4,
+            "cols": 2,
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Other items (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "help_message": "List any other items, one per line, with quantity and size if you know it.",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Text Area",
+            "icon_class": "ff-edit-textarea",
+            "template": "inputTextarea"
+          },
+          "uniqElKey": "el_1765400000042"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "vehicle",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Vehicle preference",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "JMT reviews every request and confirms the vehicle with your quote.",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Car",
+                "value": "Car",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Pickup truck",
+                "value": "Pickup truck",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Cargo van",
+                "value": "Cargo van",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              },
+              {
+                "label": "Box truck",
+                "value": "Box truck",
+                "calc_value": "",
+                "image": "",
+                "id": 3
+              },
+              {
+                "label": "Not sure",
+                "value": "Not sure",
+                "calc_value": "",
+                "image": "",
+                "id": 4
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Choose a vehicle, or Not sure.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000043"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "loading_help",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Do you need help loading or unloading?",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "JMT confirms what help is available with your quote.",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Yes",
+                "value": "Yes",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "No",
+                "value": "No",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Not sure",
+                "value": "Not sure",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Tell us if you need loading help, or choose Not sure.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000044"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<h3>Access at pickup</h3>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": "jmt-quote-legend"
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000045"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "pickup_access_stairs",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Are there stairs?",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "No stairs",
+                "value": "No stairs",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Yes, stairs",
+                "value": "Yes, stairs",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Not sure",
+                "value": "Not sure",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Tell us about stairs, or choose Not sure.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000046"
+        },
+        {
+          "index": 2,
+          "element": "input_text",
+          "attributes": {
+            "autocomplete": "",
+            "type": "text",
+            "name": "pickup_access_floor",
+            "value": "",
+            "class": "",
+            "placeholder": "",
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Floor number (optional)",
+            "label_placement": "",
+            "admin_field_label": "",
+            "help_message": "Leave blank if not sure.",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "is_unique": "no",
+            "unique_validation_message": "This value need to be unique."
+          },
+          "editor_options": {
+            "title": "Simple Text",
+            "icon_class": "ff-edit-text",
+            "template": "inputText"
+          },
+          "uniqElKey": "el_1765400000047"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "pickup_access_elevator",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Elevator access",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Elevator available",
+                "value": "Elevator available",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "No elevator",
+                "value": "No elevator",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Not needed (ground level)",
+                "value": "Not needed (ground level)",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              },
+              {
+                "label": "Not sure",
+                "value": "Not sure",
+                "calc_value": "",
+                "image": "",
+                "id": 3
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Tell us about elevator access, or choose Not sure.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000048"
+        },
+        {
+          "index": 3,
+          "element": "textarea",
+          "attributes": {
+            "autocomplete": "",
+            "name": "pickup_access_parking",
+            "value": "",
+            "id": "",
+            "class": "",
+            "placeholder": "",
+            "rows": 2,
+            "cols": 2,
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Parking or access restrictions (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "help_message": "For example: narrow driveway, gate code needed, loading dock hours.",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Text Area",
+            "icon_class": "ff-edit-textarea",
+            "template": "inputTextarea"
+          },
+          "uniqElKey": "el_1765400000049"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<h3>Access at drop-off</h3>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": "jmt-quote-legend"
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000050"
+        },
+        {
+          "index": 9,
+          "element": "input_checkbox",
+          "attributes": {
+            "type": "checkbox",
+            "name": "dropoff_same_access",
+            "value": []
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Drop-off access",
+            "admin_field_label": "Drop-off access",
+            "label_placement": "hide_label",
+            "display_type": "",
+            "help_message": "If you ticked this, you can skip the stairs, floor and elevator questions below.",
+            "advanced_options": [
+              {
+                "label": "Same stairs and elevator access as pickup",
+                "value": "Same stairs and elevator access as pickup",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "randomize_options": "no",
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              },
+              "max_selection": {
+                "value": "",
+                "message": "",
+                "global_message": "",
+                "global": true
+              },
+              "min_selection": {
+                "value": "",
+                "message": "",
+                "global_message": "",
+                "global": true
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Checkbox",
+            "icon_class": "ff-edit-checkbox-1",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000051"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "dropoff_access_stairs",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Are there stairs? (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "No stairs",
+                "value": "No stairs",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Yes, stairs",
+                "value": "Yes, stairs",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Not sure",
+                "value": "Not sure",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000052"
+        },
+        {
+          "index": 2,
+          "element": "input_text",
+          "attributes": {
+            "autocomplete": "",
+            "type": "text",
+            "name": "dropoff_access_floor",
+            "value": "",
+            "class": "",
+            "placeholder": "",
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Floor number (optional)",
+            "label_placement": "",
+            "admin_field_label": "",
+            "help_message": "Leave blank if not sure.",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "is_unique": "no",
+            "unique_validation_message": "This value need to be unique."
+          },
+          "editor_options": {
+            "title": "Simple Text",
+            "icon_class": "ff-edit-text",
+            "template": "inputText"
+          },
+          "uniqElKey": "el_1765400000053"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "dropoff_access_elevator",
+            "value": ""
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "Elevator access (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Elevator available",
+                "value": "Elevator available",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "No elevator",
+                "value": "No elevator",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Not needed (ground level)",
+                "value": "Not needed (ground level)",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              },
+              {
+                "label": "Not sure",
+                "value": "Not sure",
+                "calc_value": "",
+                "image": "",
+                "id": 3
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000054"
+        },
+        {
+          "index": 3,
+          "element": "textarea",
+          "attributes": {
+            "autocomplete": "",
+            "name": "dropoff_access_parking",
+            "value": "",
+            "id": "",
+            "class": "",
+            "placeholder": "",
+            "rows": 2,
+            "cols": 2,
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Parking or access restrictions (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "help_message": "For example: narrow driveway, gate code needed, loading dock hours.",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Text Area",
+            "icon_class": "ff-edit-textarea",
+            "template": "inputTextarea"
+          },
+          "uniqElKey": "el_1765400000055"
+        },
+        {
+          "index": 3,
+          "element": "textarea",
+          "attributes": {
+            "autocomplete": "",
+            "name": "special_instructions",
+            "value": "",
+            "id": "",
+            "class": "",
+            "placeholder": "",
+            "rows": 3,
+            "cols": 2,
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Special handling instructions (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "help_message": "",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Text Area",
+            "icon_class": "ff-edit-textarea",
+            "template": "inputTextarea"
+          },
+          "uniqElKey": "el_1765400000056"
+        },
+        {
+          "index": 1,
+          "element": "section_break",
+          "attributes": {
+            "id": "",
+            "class": "jmt-quote-stephead"
+          },
+          "settings": {
+            "label": "3. Photos",
+            "description": "Step 3 of 4",
+            "align": "left",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Section Break",
+            "icon_class": "ff-edit-section-break",
+            "template": "sectionBreak"
+          },
+          "uniqElKey": "el_1765400000057"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<p class=\"jmt-lead\">Photos are optional, but they help JMT understand your items and prepare an accurate quote.</p><p>After you send this request, email up to 5 photos (JPEG, PNG or WebP) to <a href=\"mailto:support@jmtenterprise.net\">support@jmtenterprise.net</a>. Put your name in the subject so JMT can match them to your request.</p>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": ""
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000058"
+        },
+        {
+          "index": 3,
+          "element": "textarea",
+          "attributes": {
+            "autocomplete": "",
+            "name": "photo_notes",
+            "value": "",
+            "id": "",
+            "class": "",
+            "placeholder": "",
+            "rows": 3,
+            "cols": 2,
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Additional notes (optional)",
+            "admin_field_label": "",
+            "label_placement": "",
+            "help_message": "",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": false,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Text Area",
+            "icon_class": "ff-edit-textarea",
+            "template": "inputTextarea"
+          },
+          "uniqElKey": "el_1765400000059"
+        },
+        {
+          "index": 1,
+          "element": "section_break",
+          "attributes": {
+            "id": "",
+            "class": "jmt-quote-stephead"
+          },
+          "settings": {
+            "label": "4. Contact and review",
+            "description": "Step 4 of 4",
+            "align": "left",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Section Break",
+            "icon_class": "ff-edit-section-break",
+            "template": "sectionBreak"
+          },
+          "uniqElKey": "el_1765400000060"
+        },
+        {
+          "index": 2,
+          "element": "input_text",
+          "attributes": {
+            "autocomplete": "name",
+            "type": "text",
+            "name": "name",
+            "value": "",
+            "class": "",
+            "placeholder": "",
+            "maxlength": ""
+          },
+          "settings": {
+            "container_class": "",
+            "label": "Your name",
+            "label_placement": "",
+            "admin_field_label": "",
+            "help_message": "",
+            "prefix_label": "",
+            "suffix_label": "",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Enter your name.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "is_unique": "no",
+            "unique_validation_message": "This value need to be unique."
+          },
+          "editor_options": {
+            "title": "Simple Text",
+            "icon_class": "ff-edit-text",
+            "template": "inputText"
+          },
+          "uniqElKey": "el_1765400000061"
+        },
+        {
+          "index": 1,
+          "element": "container",
+          "attributes": [],
+          "settings": {
+            "container_class": "",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_width": "",
+            "is_width_auto_calc": false
+          },
+          "columns": [
+            {
+              "width": 50,
+              "fields": [
+                {
+                  "index": 2,
+                  "element": "input_text",
+                  "attributes": {
+                    "autocomplete": "tel",
+                    "type": "text",
+                    "name": "phone",
+                    "value": "",
+                    "class": "",
+                    "placeholder": "",
+                    "maxlength": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Phone",
+                    "label_placement": "",
+                    "admin_field_label": "",
+                    "help_message": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter a 10-digit US phone number.",
+                        "global_message": "This field is required",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "This value need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Simple Text",
+                    "icon_class": "ff-edit-text",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000062"
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "fields": [
+                {
+                  "index": 1,
+                  "element": "input_email",
+                  "attributes": {
+                    "autocomplete": "email",
+                    "type": "email",
+                    "name": "email",
+                    "value": "",
+                    "id": "",
+                    "class": "",
+                    "placeholder": ""
+                  },
+                  "settings": {
+                    "container_class": "",
+                    "label": "Email",
+                    "label_placement": "",
+                    "help_message": "",
+                    "admin_field_label": "",
+                    "prefix_label": "",
+                    "suffix_label": "",
+                    "validation_rules": {
+                      "required": {
+                        "value": true,
+                        "message": "Enter a valid email address.",
+                        "global_message": "This field is required",
+                        "global": false
+                      },
+                      "email": {
+                        "value": true,
+                        "message": "Enter a valid email address.",
+                        "global_message": "This field must contain a valid email",
+                        "global": false
+                      }
+                    },
+                    "conditional_logics": {
+                      "type": "any",
+                      "status": false,
+                      "conditions": [
+                        {
+                          "field": "",
+                          "value": "",
+                          "operator": ""
+                        }
+                      ]
+                    },
+                    "is_unique": "no",
+                    "unique_validation_message": "Email address need to be unique."
+                  },
+                  "editor_options": {
+                    "title": "Email",
+                    "icon_class": "ff-edit-email",
+                    "template": "inputText"
+                  },
+                  "uniqElKey": "el_1765400000063"
+                }
+              ]
+            }
+          ],
+          "editor_options": {
+            "title": "Two Column Container",
+            "icon_class": "ff-edit-column-2"
+          },
+          "uniqElKey": "el_1765400000064"
+        },
+        {
+          "index": 8,
+          "element": "input_radio",
+          "attributes": {
+            "type": "radio",
+            "name": "preferred_contact",
+            "value": "Either"
+          },
+          "settings": {
+            "dynamic_default_value": "",
+            "container_class": "",
+            "label": "How should JMT contact you?",
+            "admin_field_label": "",
+            "label_placement": "",
+            "display_type": "",
+            "help_message": "",
+            "randomize_options": "no",
+            "advanced_options": [
+              {
+                "label": "Either",
+                "value": "Either",
+                "calc_value": "",
+                "image": "",
+                "id": 0
+              },
+              {
+                "label": "Phone",
+                "value": "Phone",
+                "calc_value": "",
+                "image": "",
+                "id": 1
+              },
+              {
+                "label": "Email",
+                "value": "Email",
+                "calc_value": "",
+                "image": "",
+                "id": 2
+              }
+            ],
+            "calc_value_status": false,
+            "enable_image_input": false,
+            "values_visible": false,
+            "enable_other_option": "no",
+            "other_option_label": "Other",
+            "other_option_placeholder": "Please specify...",
+            "other_option_required_message": "Please specify a value for the selected \"Other\" option",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "This field is required.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "layout_class": ""
+          },
+          "editor_options": {
+            "title": "Radio Field",
+            "icon_class": "ff-edit-radio",
+            "element": "input-radio",
+            "template": "inputCheckable"
+          },
+          "uniqElKey": "el_1765400000065"
+        },
+        {
+          "index": 5,
+          "element": "terms_and_condition",
+          "attributes": {
+            "type": "checkbox",
+            "name": "acknowledged",
+            "value": false,
+            "class": ""
+          },
+          "settings": {
+            "tnc_html": "I understand this is a quote request. My pickup or delivery is confirmed only after JMT Enterprise reviews my request and agrees the service with me.",
+            "has_checkbox": true,
+            "admin_field_label": "Acknowledgement",
+            "container_class": "jmt-quote-nolabel",
+            "validation_rules": {
+              "required": {
+                "value": true,
+                "message": "Please confirm you understand this is a request, not a booking.",
+                "global_message": "This field is required",
+                "global": false
+              }
+            },
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            }
+          },
+          "editor_options": {
+            "title": "Terms & Conditions",
+            "icon_class": "ff-edit-terms-condition",
+            "template": "termsCheckbox"
+          },
+          "uniqElKey": "el_1765400000066"
+        },
+        {
+          "index": 17,
+          "element": "custom_html",
+          "attributes": [],
+          "settings": {
+            "html_codes": "<p>We use your details only to review and respond to this request. See our <a href=\"/privacy-policy\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.</p>",
+            "conditional_logics": {
+              "type": "any",
+              "status": false,
+              "conditions": [
+                {
+                  "field": "",
+                  "value": "",
+                  "operator": ""
+                }
+              ]
+            },
+            "container_class": ""
+          },
+          "editor_options": {
+            "title": "Custom HTML",
+            "icon_class": "ff-edit-html",
+            "template": "customHTML"
+          },
+          "uniqElKey": "el_1765400000067"
+        }
+      ],
+      "submitButton": {
+        "uniqElKey": "el_1524065200616",
+        "element": "button",
+        "attributes": {
+          "type": "submit",
+          "class": ""
+        },
+        "settings": {
+          "align": "left",
+          "button_style": "",
+          "container_class": "",
+          "help_message": "",
+          "background_color": "#c8161a",
+          "button_size": "md",
+          "color": "#ffffff",
+          "button_ui": {
+            "type": "default",
+            "text": "Send quote request",
+            "img_url": ""
+          },
+          "normal_styles": {
+            "backgroundColor": "#c8161a",
+            "borderColor": "#c8161a",
+            "color": "#ffffff",
+            "borderRadius": "9999",
+            "minWidth": "100%"
+          },
+          "hover_styles": {
+            "backgroundColor": "#b00a0c",
+            "borderColor": "#b00a0c",
+            "color": "#ffffff",
+            "borderRadius": "9999",
+            "minWidth": "100%"
+          },
+          "current_state": "normal_styles"
+        },
+        "editor_options": {
+          "title": "Submit Button"
+        }
+      }
+    },
+    "has_payment": "0",
+    "type": "form",
+    "conditions": null,
+    "created_by": "1",
+    "created_at": "2026-12-11 00:00:00",
+    "updated_at": "2026-12-11 00:00:00",
+    "metas": [
+      {
+        "meta_key": "formSettings",
+        "value": "{\"confirmation\": {\"redirectTo\": \"customUrl\", \"messageToShow\": \"Thank you. Your quote request has been received.\", \"customPage\": null, \"samePageFormBehavior\": \"hide_form\", \"customUrl\": \"https://jmtenterprise.net/request-received/\", \"enable_query_string\": \"no\", \"query_strings\": \"\", \"redirectMessage\": \"\"}, \"restrictions\": {\"limitNumberOfEntries\": {\"enabled\": false, \"numberOfEntries\": null, \"period\": \"total\", \"limitReachedMsg\": \"Maximum number of entries exceeded.\"}, \"scheduleForm\": {\"enabled\": false, \"start\": null, \"end\": null, \"selectedDays\": null, \"pendingMsg\": \"Form submission is not started yet.\", \"expiredMsg\": \"Form submission is now closed.\"}, \"requireLogin\": {\"enabled\": false, \"requireLoginMsg\": \"You must be logged in to submit the form.\"}, \"denyEmptySubmission\": {\"enabled\": false, \"message\": \"Sorry, you cannot submit an empty form. Let's hear what you wanna say.\"}}, \"layout\": {\"labelPlacement\": \"top\", \"helpMessagePlacement\": \"under_input\", \"errorMessagePlacement\": \"inline\", \"cssClassName\": \"jmt-quote-form\", \"asteriskPlacement\": \"asterisk-right\"}, \"delete_entry_on_submission\": \"no\", \"conv_form_per_step_save\": false, \"conv_form_resume_from_last_step\": false}"
+      },
+      {
+        "meta_key": "notifications",
+        "value": "{\"name\": \"Admin Notification Email\", \"sendTo\": {\"type\": \"email\", \"email\": \"support@jmtenterprise.net\", \"field\": \"email\", \"routing\": [{\"input_value\": \"\", \"field\": null, \"operator\": \"=\", \"value\": null}]}, \"fromName\": \"JMT Enterprise website\", \"fromEmail\": \"noreply@jmtenterprise.net\", \"replyTo\": \"{inputs.email}\", \"bcc\": \"\", \"subject\": \"New quote request from {inputs.name}\", \"message\": \"<p>{all_data}</p>\\n<p>Submitted: {submission.created_at}<br />Page: {embed_post.permalink}<br />IP address: {ip}</p>\\n<p>View in WordPress: {submission.admin_view_url}</p>\", \"conditionals\": {\"status\": false, \"type\": \"all\", \"conditions\": [{\"field\": null, \"operator\": \"=\", \"value\": null}]}, \"enabled\": true, \"email_template\": \"\", \"asPlainText\": \"no\", \"pdf_attachments\": [], \"attachments\": [], \"media_attachments\": []}"
+      },
+      {
+        "meta_key": "notifications",
+        "value": "{\"name\": \"Customer Confirmation Email\", \"sendTo\": {\"type\": \"field\", \"email\": \"\", \"field\": \"email\", \"routing\": [{\"input_value\": \"\", \"field\": null, \"operator\": \"=\", \"value\": null}]}, \"fromName\": \"JMT Enterprise\", \"fromEmail\": \"noreply@jmtenterprise.net\", \"replyTo\": \"support@jmtenterprise.net\", \"bcc\": \"\", \"subject\": \"We received your quote request \\u2013 JMT Enterprise\", \"message\": \"<p>Hi {inputs.name},</p>\\n<p>Thank you for your quote request. JMT Enterprise will review your details and contact you with a quote and availability.</p>\\n<p>Your pickup or delivery is confirmed only after JMT agrees the service with you. Submitting the form or receiving this email does not reserve a vehicle.</p>\\n<p>Have photos of your items? Reply to this email or send them to support@jmtenterprise.net.</p>\\n<p>A copy of your answers:</p>\\n<p>{all_data}</p>\\n<p>Need to change something? Call 720-983-4400 or email support@jmtenterprise.net.</p>\\n<p>JMT Enterprise<br />720-983-4400 \\u00b7 support@jmtenterprise.net</p>\", \"conditionals\": {\"status\": false, \"type\": \"all\", \"conditions\": [{\"field\": null, \"operator\": \"=\", \"value\": null}]}, \"enabled\": true, \"email_template\": \"\", \"asPlainText\": \"no\", \"pdf_attachments\": [], \"attachments\": [], \"media_attachments\": []}"
+      },
+      {
+        "meta_key": "template_name",
+        "value": "blank_form"
+      },
+      {
+        "meta_key": "step_data_persistency_status",
+        "value": "no"
+      },
+      {
+        "meta_key": "_primary_email_field",
+        "value": "email"
+      }
+    ]
+  }
+]
