@@ -44,3 +44,7 @@ header#masthead{position:sticky !important;top:0;z-index:100}
 .fluentform_wrapper_3 .error.text-danger{font-size:13px;color:#b00a0c;margin-top:6px}
 .fluentform_wrapper_3 .ff-el-is-error .ff-el-form-control{border-color:#b00a0c}
 @media (max-width:767px){.fluentform_wrapper_3 .ff-el-section-title{font-size:21px}.fluentform_wrapper_3 .ff-t-container{flex-direction:column}.fluentform_wrapper_3 .ff-t-cell{width:100% !important;flex-basis:auto !important}}
+.fluentform_wrapper_3 .jmt-quote-legend h3{font-size:18px;line-height:1.4;margin:12px 0 4px;letter-spacing:0}
+.fluentform_wrapper_3 .jmt-quote-legend p{font-size:14px;color:#64748b;margin:0}
+.fluentform_wrapper_3 fieldset>.ff-el-section-break:first-of-type{margin-top:0;padding-top:0;border-top:0}
+.fluentform_wrapper_3 .ff-el-input--content .ff-el-form-check{margin-bottom:4px}
