@@ -5,3 +5,11 @@
 .elementor-element-3b6d21e .hfe-nav-menu a.hfe-menu-item{font-family:"Plus Jakarta Sans",sans-serif;font-size:15px;font-weight:600;color:#475569;padding:8px 14px;text-decoration:none}
 .elementor-element-3b6d21e .hfe-nav-menu a.hfe-menu-item:hover,.elementor-element-3b6d21e .hfe-nav-menu .current-menu-item>a.hfe-menu-item{color:#173a7a}
 a.elementor-button,.elementor-button,.elementor a.elementor-button:hover{text-decoration:none !important}
+/* Button groups meant to size to their content (kit left width empty, which Elementor treats as 100%) */
+@media (min-width:1025px){.elementor-element.elementor-element-abe1025,.elementor-element.elementor-element-1d6a7d4,.elementor-element.elementor-element-a8560e9,.elementor-element.elementor-element-26d7130,.elementor-element.elementor-element-fc756b1{--width:auto;width:auto !important;flex:0 0 auto}}
+/* Route illustration: only the dashed path SVG fills the box; icon SVGs keep their own size */
+.jmt-route * svg{position:static !important;inset:auto !important;width:auto !important;height:auto !important}
+/* Sticky header (HFE sets #masthead to relative) */
+header#masthead{position:sticky !important;top:0;z-index:100}
+.admin-bar header#masthead{top:32px}
+@media (max-width:782px){.admin-bar header#masthead{top:0}}
